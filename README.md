@@ -1,18 +1,19 @@
 <div align="center">
 <p align="center">
-  <img src="./assets/terminal.svg" alt="Animated terminal: Gaurav Kumar — systems &amp; AI engineer" width="920">
+  <img src="./assets/terminal.svg" alt="Animated terminal: ARtoRiAs10 — systems & AI engineer" width="920">
 </p>
 
+<h1 align="center">ARtoRiAs10</h1>
 
-# Gaurav Kumar 👋
+<p align="center">
+<strong>Systems & AI Engineer — kernels, containers, LLM pipelines, full-stack apps</strong>
+</p>
 
-**Systems & AI Engineer — kernels, containers, LLM pipelines, full-stack apps**
-
-*I build low-level systems from scratch and production-grade AI/data platforms on top of them.*
+<p align="center">
+<em>I build low-level systems from scratch and production-grade AI/data platforms on top of them.</em>
+</p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-ARtoRiAs10-181717?style=for-the-badge&logo=github)](https://github.com/ARtoRiAs10)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-ARtOrias11-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/ARtOrias11)
-[![Kaggle](https://img.shields.io/badge/Kaggle-artorias12-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/artorias12)
 ![Profile views](https://komarev.com/ghpvc/?username=ARtoRiAs10&label=Profile%20views&style=for-the-badge)
 
 </div>
@@ -24,8 +25,8 @@
 <summary><b>📑 Contents</b> — jump to a section</summary>
 
 - [🧭 About](#-about) · [🧰 Tech Arsenal](#-tech-arsenal) · [🚀 Featured Projects](#-featured-projects)
-- [🏎️ 3D design & motion](#️-3d-design--motion--racing-rings-and-blue-flames) · [⭐ Top repositories](#-top-repositories--by-community-signal)
-- [🎮 Games & simulations](#-games--simulations) · [🏗️ How I work](#️-how-i-work) · [📊 GitHub stats](#-github-stats)
+- [🎨 3D Design & Motion](#-3d-design--motion) · [⭐ Top Repositories](#-top-repositories--by-community-signal)
+- [🎮 Games & Simulations](#-games--simulations) · [🏗️ How I Work](#️-how-i-work) · [📊 GitHub Stats](#-github-stats)
 
 </details>
 <!-- TOC END -->
@@ -37,11 +38,9 @@
 - 🔬 Currently deep in: RAG systems, agent infrastructure (MCP, multi-agent), Kubernetes/GitOps, eBPF/containers, kernel development
 - 🌱 I learn by building from scratch — then hardening to production grade (tests, CI, security, benchmarks)
 - 🏆 Hackathon winner — MeloSynthiaAI team project (16 contributions)
-- 📫 Reach me: open an issue/discussion on any repo below · [Hugging Face](https://huggingface.co/ARtOrias11) · [Kaggle](https://www.kaggle.com/artorias12) · notes site: [artorias10.github.io/my_notes](https://artorias10.github.io/my_notes/)
+- 📫 Reach me: open an issue/discussion on any repo below · notes site: [artorias10.github.io/my_notes](https://artorias10.github.io/my_notes/)
 
-<!-- ASK START -->
 **💬 Ask me about:** `kernels & containers` · `RAG / LLM pipelines` · `Terraform & Kubernetes` · `3D motion studies` · `building from scratch, then hardening`
-<!-- ASK END -->
 
 ## 🧰 Tech Arsenal
 
@@ -67,7 +66,6 @@
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
@@ -79,81 +77,69 @@
 
 | Project | What it is | Live / Playground |
 |---|---|---|
-| [**Rag_system**](https://github.com/ARtoRiAs10/Rag_system) | Offline-first RAG service — TF-IDF retrieval, cited answers, OpenRouter free-tier LLMs, API-key auth + rate limiting | [🔴 Live demo (HF Spaces)](https://huggingface.co/spaces/ARtOrias11/rag-system) |
-| [**devflow**](https://github.com/ARtoRiAs10/devflow) | CI/CD platform: 2 FastAPI microservices + React UI on AWS ECS via Terraform (ALB/RDS/ECR/ClassWatch), OIDC deploys | [Streamlit playground](https://github.com/ARtoRiAs10/devflow/blob/main/devflow/streamlit_app.py) |
-| [**LLM-data-pipeline**](https://github.com/ARtoRiAs10/LLM-data-pipeline) | Kafka → Spark dedup/quality/tokenize/shard → DDP training, Airflow DAG, live dashboard | [Streamlit dashboard](https://github.com/ARtoRiAs10/LLM-data-pipeline/blob/main/llm-data-pipeline/dashboard/app.py) |
-| [**ai-sentiment-dashboard**](https://github.com/ARtoRiAs10/ai-sentiment-dashboard) | Real-time sentiment analytics — Next.js + FastAPI + OpenRouter, SSE live stream, Vercel-free deployment | [Streamlit playground](https://github.com/ARtoRiAs10/ai-sentiment-dashboard/blob/main/ai-sentiment-dashboard/streamlit_app.py) |
-| [**os_component_**](https://github.com/ARtoRiAs10/os_component_) | 14 low-level OS projects: TCP/IP stack, eBPF firewall, KV engine, seccomp sandbox, KVM, WASM runtime, container runtime… | [Playground](https://github.com/ARtoRiAs10/os_component_/blob/main/streamlit_app.py) |
-| [**os-writing**](https://github.com/ARtoRiAs10/os-writing) | Writing an OS from scratch, chapter by chapter (boot sector → protected mode → C kernel → drivers/FS → processes) | [Playground + boot screenshots](https://github.com/ARtoRiAs10/os-writing/blob/main/streamlit_app.py) |
-| [**Ai-Code-Assistant**](https://github.com/ARtoRiAs10/Ai-Code-Assistant) | Chat-with-your-code AI (Next.js + FastAPI + free OpenRouter models), layered backend architecture, 90% coverage | — |
-| [**DFS**](https://github.com/ARtoRiAs10/DFS) | Distributed file system in Go (gRPC master/worker) — downloads fixed end-to-end, compose stack | — |
-| [**Json-parser**](https://github.com/ARtoRiAs10/Json-parser) | C JSON parser hardened against the stdlib oracle (exponents, empty arrays, trailing commas, leading zeros) | — |
-| [**Git_care_Taker**](https://github.com/ARtoRiAs10/Git_care_Taker) | Agentic GitHub-repo caretaker: README/triage/deps bots + a read-only production scanner that audits any repo | [📚 Notes site](https://artorias10.github.io/my_notes/) |
+| [**Git_care_Taker**](https://github.com/ARtoRiAs10/Git_care_Taker) | Agentic GitHub maintenance layer: README/triage/dependency bots + read-only production scanner | [📚 Notes](https://artorias10.github.io/my_notes/) |
+| [**AetherOps-**](https://github.com/ARtoRiAs10/AetherOps-) | Enterprise AI control plane: LLM gateway, RAG, SQL guard, agents, evals | — |
+| [**Distributed-trading-platform-**](https://github.com/ARtoRiAs10/Distributed-trading-platform-) | Distributed trading platform in Go | — |
+| [**liquidation-hunter**](https://github.com/ARtoRiAs10/liquidation-hunter) | Crypto liquidation cascade detection with Hawkes processes | — |
+| [**BCI_Motor_Control**](https://github.com/ARtoRiAs10/BCI_Motor_Control) | EEG motor-imagery classification for BCI | — |
+| [**brain_connectivity_analysis**](https://github.com/ARtoRiAs10/brain_connectivity_analysis) | Graph-theory fMRI/EEG connectivity analysis ⭐ 4 | — |
+| [**rackd**](https://github.com/ARtoRiAs10/rackd) | Data center GPU/CPU telemetry daemon in C | — |
+| [**Go_Advance**](https://github.com/ARtoRiAs10/Go_Advance) | Go advanced practice (concurrency, gRPC, etc.) | — |
+| [**Go_Concurrency**](https://github.com/ARtoRiAs10/Go_Concurrency) | Go concurrency patterns | — |
 
-<!-- PRACTICE PROGRAMME START -->
-## 📚 Practice programme — 38 complete curricula
+---
 
-654 lessons across 38 repos (languages, systems, infra, data & AI) — each with detailed docs, runnable code,
-5-part assignments, Top-50 interview Q&A (1,900 questions), cheat sheets, flashcards and mock-quiz runners.
+## 🎨 3D Design & Motion
 
-🌐 Combined docs website: [**my_notes — Practice Docs**](https://github.com/ARtoRiAs10/my_notes) (one deployable site, a page per project — [live](https://artorias10.github.io/my_notes/)) ·
-🛠️ Generator & audit trail: [**Git_care_Taker**](https://github.com/ARtoRiAs10/Git_care_Taker)
-
-<!-- PRACTICE PROGRAMME END -->
-
-<!-- 3D SHOWCASE START -->
-## 🏎️ 3D design & motion — racing, rings and blue flames
-
-Original animated studies drawn in code (Python + PIL — every frame generated, no game assets):
+Original animated studies — every GIF is generated frame-by-frame in Python/Pillow from scratch (no game assets, no stock footage):
 
 <p align="center">
-  <img src="./assets/racing-3d.gif" alt="Animated midnight racing car speeding along a dusk road" width="31%">
-  <img src="./assets/elden-ring-3d.gif" alt="Animated golden ring glowing above a dark landscape" width="31%">
-  <img src="./assets/artorias-3d.gif" alt="Animated blue-flame knight silhouette among ruined pillars" width="31%">
+  <img src="./assets/racing-3d.gif" alt="Midnight racing car on dusk road" width="31%">
+  <img src="./assets/elden-ring-3d.gif" alt="Golden ring over dark landscape" width="31%">
+  <img src="./assets/artorias-3d.gif" alt="Blue-flame knight among pillars" width="31%">
 </p>
 
-| Study | Craft notes |
+| Study | Craft Notes |
 |---|---|
-| 🏁 **Midnight GP** (`assets/racing-3d.gif`) | Parallax mountains, dashed-road scroll, rotating wheel spokes, speed lines, dusk gradient sky |
-| 💍 **The Golden Ring** (`assets/elden-ring-3d.gif`) | Rotating arc segments, rising ember motes, silhouetted tree of light |
-| ⚔️ **The Blue-Flame Knight** (`assets/artorias-3d.gif`) | Flickering greatsword flames, drifting mist wisps, ruined-pillar scene |
-
-Related builds: [**2dTo3D**](https://github.com/ARtoRiAs10/2dTo3D) (2D→3D generation) · [**space-invaders**](https://github.com/ARtoRiAs10/space-invaders) (arcade shooter from scratch) · [**Webots-obstacle-fsm-**](https://github.com/ARtoRiAs10/Webots-obstacle-fsm-) (robot FSM in a 3D simulator) · [**Real-Time_Control_System**](https://github.com/ARtoRiAs10/Real-Time_Control_System) (3D-ish control simulations with dashboards)
+| 🏁 **Midnight GP** (`assets/racing-3d.gif`) | Parallax mountains, dashed-road scroll, rotating wheel spokes, speed lines |
+| 💍 **The Golden Ring** (`assets/elden-ring-3d.gif`) | Rotating arc segments, rising ember motes, silhouetted tree |
+| ⚔️ **Blue-Flame Knight** (`assets/artorias-3d.gif`) | Flickering greatsword flames, drifting mist, ruined pillars |
 
 > Fan-inspired original art made for fun — not game assets, not affiliated with any studio.
-<!-- 3D SHOWCASE END -->
 
-<!-- TOP REPOS START -->
-## ⭐ Top repositories — by community signal
+---
 
-Auto-ranked from the GitHub API (stars → forks → most recently pushed), refreshed by `scripts/update_profile_readme.py`:
+## ⭐ Top Repositories — by community signal
 
-| Repository | Signal | Language | Last push | What it is |
-|---|---|---|---|---|
-| [**lingo**](https://github.com/ARtoRiAs10/lingo) | ⭐ 2 · 🍴 0 | TypeScript | 2026-12-13 | A Duolingo-inspired language learning platform built with Next.js 14, TypeScript, Drizzle ORM,  |
-| [**DeployHub**](https://github.com/ARtoRiAs10/DeployHub) | ⭐ 2 · 🍴 0 | JavaScript | 2026-05-25 | A full-stack deployment platform similar to Vercel. Deploy GitHub repos or ZIP files to S3 with |
-| [**OpenDocs**](https://github.com/ARtoRiAs10/OpenDocs) | ⭐ 2 · 🍴 0 | TypeScript | 2026-05-10 | A full-stack, real-time collaborative document editor built with Next.js, React, TypeScript, Co |
-| [**finance-dashboard**](https://github.com/ARtoRiAs10/finance-dashboard) | ⭐ 1 · 🍴 0 | TypeScript | 2026-12-15 | A modern, responsive financial analytics dashboard built with Next.js and TypeScript. Track you |
-| [**Json-parser**](https://github.com/ARtoRiAs10/Json-parser) | ⭐ 1 · 🍴 0 | C | 2026-12-15 | — |
-| [**velox-ai**](https://github.com/ARtoRiAs10/velox-ai) | ⭐ 1 · 🍴 0 | C | 2026-12-09 | Lightweight OpenAI-compatible LLM reverse proxy in C11 with SSE failover, exact-match cache, to |
-| [**tdd-bdd-final-project**](https://github.com/ARtoRiAs10/tdd-bdd-final-project) | ⭐ 1 · 🍴 0 | Python | 2026-04-08 | For TDD/BDD |
-| [**Learnify**](https://github.com/ARtoRiAs10/Learnify) | ⭐ 1 · 🍴 0 | TypeScript | 2026-04-05 | 🧠 Learnify AI – AI-Powered Learning Assistant  Transform any YouTube video or PDF into an inter |
-| [**CareerAI**](https://github.com/ARtoRiAs10/CareerAI) | ⭐ 1 · 🍴 0 | JavaScript | 2026-04-03 | Full-stack application that uses AI (via OpenRouter) to recommend jobs and generate tailored co |
-| [**EcomShop**](https://github.com/ARtoRiAs10/EcomShop) | ⭐ 1 · 🍴 0 | TypeScript | 2026-03-17 | A full-stack customer support chatbot for e-commerce, built with Next.js (frontend), Spring Boo |
+Auto-ranked from the GitHub API (stars → forks → most recently pushed):
 
-_More in [Featured Projects](#-featured-projects) above — hands-on, test-gated builds across systems, AI and the web._
-<!-- TOP REPOS END -->
+| Repository | Stars | Forks | Language | Last Push | Description |
+|---|---|---|---|---|---|
+| [**lingo**](https://github.com/ARtoRiAs10/lingo) | 2 | 0 | TypeScript | 2026-12-13 | Duolingo-inspired language learning platform |
+| [**DeployHub**](https://github.com/ARtoRiAs10/DeployHub) | 2 | 0 | JavaScript | 2026-05-25 | Full-stack deployment platform |
+| [**OpenDocs**](https://github.com/ARtoRiAs10/OpenDocs) | 2 | 0 | TypeScript | 2026-05-10 | Real-time collaborative document editor |
+| [**finance-dashboard**](https://github.com/ARtoRiAs10/finance-dashboard) | 1 | 0 | TypeScript | 2026-12-15 | Financial analytics dashboard |
+| [**Json-parser**](https://github.com/ARtoRiAs10/Json-parser) | 1 | 0 | C | 2026-12-15 | C JSON parser hardened against stdlib |
+| [**velox-ai**](https://github.com/ARtoRiAs10/velox-ai) | 1 | 0 | C | 2026-12-09 | Lightweight OpenAI-compatible LLM proxy |
+| [**tdd-bdd-final-project**](https://github.com/ARtoRiAs10/tdd-bdd-final-project) | 1 | 0 | Python | 2026-04-08 | TDD/BDD practice |
+| [**Learnify**](https://github.com/ARtoRiAs10/Learnify) | 1 | 0 | TypeScript | 2026-04-05 | AI-powered learning assistant |
+| [**CareerAI**](https://github.com/ARtoRiAs10/CareerAI) | 1 | 0 | JavaScript | 2026-04-03 | AI job recommendation & cover letters |
+| [**EcomShop**](https://github.com/ARtoRiAs10/EcomShop) | 1 | 0 | TypeScript | 2026-03-17 | E-commerce support chatbot |
 
-## 🎮 Games & simulations
+---
+
+## 🎮 Games & Simulations
 
 | Project | What it is |
 |---|---|
-| [**space-invaders**](https://github.com/ARtoRiAs10/space-invaders) | Arcade space-shooter built from scratch |
-| [**Webots-obstacle-fsm**](https://github.com/ARtoRiAs10/Webots-obstacle-fsm-) | Robot obstacle avoidance as an explicit finite-state machine in Webots |
-| [**Real-Time_Control_System**](https://github.com/ARtoRiAs10/Real-Time_Control_System) | 9 real-time control simulations (RTOS flight control, FPGA motor control, CAN diagnostics, Kalman navigation, BMS…) with dashboards |
-| [**lingo**](https://github.com/ARtoRiAs10/lingo) | Duolingo-style language learning (Next.js 14 + Drizzle + Clerk): hearts, XP, streaks, shop |
+| [**space-invaders**](https://github.com/ARtoRiAs10/space-invaders) | Arcade space-shooter from scratch |
+| [**Webots-obstacle-fsm-**](https://github.com/ARtoRiAs10/Webots-obstacle-fsm-) | Robot FSM in 3D simulator |
+| [**Real-Time_Control_System**](https://github.com/ARtoRiAs10/Real-Time_Control_System) | 9 real-time control simulations with dashboards |
+| [**lingo**](https://github.com/ARtoRiAs10/lingo) | Duolingo-style language learning |
 
-## 🏗️ How I work
+---
+
+## 🏗️ How I Work
 
 Every project ships the same way — **production grade, not just "it runs on my machine"**:
 
@@ -164,20 +150,20 @@ Every project ships the same way — **production grade, not just "it runs on my
 - ✅ Infrastructure as code (Terraform/AWS ECS, Docker/Compose), OIDC deploys — no static cloud keys
 - ✅ GPL-3.0 practicing: free, copyleft, learn-in-the-open
 
-## 📊 GitHub stats
+---
+
+## 📊 GitHub Stats
 
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=ARtoRiAs10&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ARtoRiAs10&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
-<!-- STREAK START -->
 <p align="center">
   <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=ARtoRiAs10&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
-<!-- STREAK END -->
 
-## 🐍 Contribution snake
+## 🐍 Contribution Snake
 
 <p align="center"><i>Consistency compounds — small commits, every day.</i></p>
 <p align="center"><img src="https://raw.githubusercontent.com/ARtoRiAs10/ARtoRiAs10/output/github-contribution-grid-snake.svg" alt="Contribution snake eating my GitHub contribution graph"></p>
@@ -186,11 +172,9 @@ Every project ships the same way — **production grade, not just "it runs on my
 
 <div align="center">
 
-<!-- CAPSULE START -->
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer&text=BUILD%20FROM%20SCRATCH%20-%20SHIP%20LIKE%20IT%20MATTERS&fontSize=16&fontColor=ffffff" alt="" />
 </p>
-<!-- CAPSULE END -->
 
 **"Understand it from the metal up, then ship it like it matters."**
 
